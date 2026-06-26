@@ -1,0 +1,1273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sacred Bloom Retreat — Heal. Bloom. Rise. | Women's Wellness Retreats Boston</title>
+<meta name="description" content="Sacred Bloom Retreat offers intimate women's wellness experiences in Boston and New England. Tea ceremony, sound healing, journaling, candle rituals, and sisterhood — founded by Iesha Levers." />
+<meta property="og:title" content="Sacred Bloom Retreat — Heal. Bloom. Rise." />
+<meta property="og:description" content="Intimate women's wellness retreats in Boston and New England. A sacred space to heal, rest, and bloom. Founded by Iesha Levers." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://sacredbloomretreat.com" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://sacredbloomretreat.com" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Sacred Bloom Retreat","description":"Intimate women's wellness retreats in Boston and New England","founder":{"@type":"Person","name":"Iesha Levers"},"address":{"@type":"PostalAddress","addressLocality":"Boston","addressRegion":"MA","addressCountry":"US"},"url":"https://sacredbloomretreat.com","email":"contact@sacredbloomretreat.com"}<\/script>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+<style>
+:root {
+  --purple:     #3B1F5E;
+  --purple-mid: #5C3A8A;
+  --pink:       #D4788A;
+  --pink-light: #F0C4CC;
+  --gold:       #C9A84C;
+  --gold-light: #E8D5A3;
+  --cream:      #FAF6F0;
+  --sage:       #7A9E7E;
+  --sage-light: #C8DBC9;
+  --white:      #FFFFFF;
+  --text-dark:  #2C1A3E;
+  --text-mid:   #6B5B7B;
+  --text-light: #A89BB5;
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:'Jost','Helvetica Neue',Arial,sans-serif;background:var(--cream);color:var(--text-dark);overflow-x:hidden;
+  }
+
+h1,h2,h3,h4{font-family:'Cormorant Garamond','Georgia','Times New Roman',serif;font-weight:300;line-height:1.2;}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:1.1rem 4rem;background:rgba(250,246,240,0.96);backdrop-filter:blur(12px);border-bottom:1px solid rgba(201,168,76,0.2);transition:box-shadow 0.3s;}
+.nav-logo{font-family:'Cormorant Garamond',serif;font-size:1.45rem;color:var(--purple);text-decoration:none;letter-spacing:0.04em;}
+.nav-logo span{color:var(--gold);}
+.nav-links{display:flex;gap:2rem;list-style:none;}
+.nav-links a{font-size:0.75rem;font-weight:400;letter-spacing:0.14em;text-transform:uppercase;color:var(--text-mid);text-decoration:none;transition:color 0.3s;}
+.nav-links a:hover{color:var(--gold);}
+.nav-cta{background:var(--purple)!important;color:var(--white)!important;padding:0.55rem 1.3rem;border-radius:2px;}
+.nav-cta:hover{background:var(--gold)!important;}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px;}
+.hamburger span{display:block;width:24px;height:2px;background:var(--purple);border-radius:2px;transition:all 0.3s;}
+
+/* HERO */
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;background:linear-gradient(145deg,#1A0A2E 0%,#3B1F5E 40%,#5C3A8A 70%,#7A4A6A 100%);padding:8rem 2rem 4rem;}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse at 20% 50%,rgba(212,120,138,0.15) 0%,transparent 50%),radial-gradient(ellipse at 80% 20%,rgba(201,168,76,0.1) 0%,transparent 40%),radial-gradient(ellipse at 60% 80%,rgba(122,158,126,0.1) 0%,transparent 40%);pointer-events:none;}
+.petal{position:absolute;border-radius:60% 40% 70% 30%/50% 60% 40% 50%;opacity:0.06;animation:floatPetal 12s ease-in-out infinite;}
+.petal:nth-child(1){width:300px;height:300px;background:var(--pink);top:10%;left:5%;animation-delay:0s;}
+.petal:nth-child(2){width:200px;height:200px;background:var(--gold);top:60%;right:8%;animation-delay:-4s;}
+.petal:nth-child(3){width:250px;height:250px;background:var(--sage);bottom:10%;left:20%;animation-delay:-8s;}
+@keyframes floatPetal{0%,100%{transform:translate(0,0) rotate(0deg);}33%{transform:translate(15px,-20px) rotate(5deg);}66%{transform:translate(-10px,10px) rotate(-3deg);}}
+.hero-content{position:relative;z-index:2;text-align:center;max-width:780px;}
+.hero-eyebrow{font-size:0.7rem;font-weight:400;letter-spacing:0.3em;text-transform:uppercase;color:var(--gold-light);margin-bottom:1.5rem;opacity:0;animation:fadeUp 1s ease forwards 2.8s;}
+.hero h1{font-size:clamp(2.8rem,7vw,5.2rem);color:var(--white);margin-bottom:1.5rem;font-weight:300;opacity:0;animation:fadeUp 1s ease forwards 3.2s;}
+.hero h1 em{font-style:italic;color:var(--gold-light);}
+.hero-sub{font-size:1.02rem;font-weight:300;color:rgba(255,255,255,0.75);line-height:1.8;max-width:560px;margin:0 auto 2rem;opacity:0;animation:fadeUp 1s ease forwards 3.6s;}
+.hero-tagline{font-family:'Cormorant Garamond',serif;font-size:1.05rem;font-style:italic;color:var(--gold-light);letter-spacing:0.1em;margin-bottom:2.5rem;opacity:0;animation:fadeUp 1s ease forwards 3.9s;}
+.hero-badges{display:flex;gap:1.5rem;justify-content:center;flex-wrap:wrap;margin-bottom:2.5rem;opacity:0;animation:fadeUp 1s ease forwards 4.1s;}
+.hero-badge{font-size:0.68rem;letter-spacing:0.18em;text-transform:uppercase;color:rgba(255,255,255,0.5);border:1px solid rgba(255,255,255,0.15);padding:0.4rem 1rem;border-radius:20px;}
+.hero-buttons{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;opacity:0;animation:fadeUp 1s ease forwards 4.4s;}
+@keyframes welcomeSeq{
+  0%{opacity:0;transform:translateY(8px);}
+  18%{opacity:1;transform:translateY(0);}
+  68%{opacity:1;}
+  100%{opacity:0.55;}
+}
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px);}to{opacity:1;transform:translateY(0);}}
+
+/* BUTTONS */
+.btn-primary{display:inline-block;padding:1rem 2.5rem;background:var(--gold);color:var(--white);font-size:0.75rem;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;text-decoration:none;border:none;cursor:pointer;transition:all 0.3s;border-radius:2px;font-family:'Jost',sans-serif;}
+.btn-primary:hover{background:var(--white);color:var(--purple);transform:translateY(-2px);box-shadow:0 8px 30px rgba(201,168,76,0.3);}
+.btn-outline{display:inline-block;padding:1rem 2.5rem;background:transparent;color:var(--white);font-size:0.75rem;font-weight:400;letter-spacing:0.2em;text-transform:uppercase;text-decoration:none;border:1px solid rgba(255,255,255,0.4);cursor:pointer;transition:all 0.3s;border-radius:2px;font-family:'Jost',sans-serif;}
+.btn-outline:hover{border-color:var(--gold-light);color:var(--gold-light);transform:translateY(-2px);}
+.btn-purple{display:inline-block;padding:1rem 2.5rem;background:var(--purple);color:var(--white);font-size:0.75rem;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;text-decoration:none;border:none;cursor:pointer;transition:all 0.3s;border-radius:2px;font-family:'Jost',sans-serif;}
+.btn-purple:hover{background:var(--gold);transform:translateY(-2px);}
+.btn-gold-outline{display:inline-block;padding:1rem 2.5rem;background:transparent;color:var(--gold);font-size:0.75rem;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;text-decoration:none;border:1px solid var(--gold);cursor:pointer;transition:all 0.3s;border-radius:2px;font-family:'Jost',sans-serif;}
+.btn-gold-outline:hover{background:var(--gold);color:var(--white);transform:translateY(-2px);}
+
+/* SECTIONS */
+section{padding:7rem 2rem;}
+.si{max-width:1100px;margin:0 auto;}
+.eyebrow{font-size:0.68rem;font-weight:400;letter-spacing:0.3em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem;display:block;}
+.stitle{font-size:clamp(1.9rem,4vw,2.8rem);color:var(--purple);margin-bottom:1.5rem;}
+.sbody{font-size:1rem;font-weight:300;line-height:1.9;color:var(--text-mid);max-width:620px;}
+.divider{width:60px;height:1px;background:var(--gold);margin:1.5rem 0;}
+.divider-c{margin:1.5rem auto;}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity 0.8s ease,transform 0.8s ease;}
+.reveal.visible{opacity:1;transform:translateY(0);}
+
+/* TRUST STRIP */
+.trust-strip{background:var(--purple);padding:1.2rem 2rem;}
+.trust-inner{max-width:1100px;margin:0 auto;display:flex;justify-content:center;align-items:center;gap:2.5rem;flex-wrap:wrap;}
+.trust-item{display:flex;align-items:center;gap:0.6rem;font-size:0.72rem;letter-spacing:0.15em;text-transform:uppercase;color:rgba(255,255,255,0.65);}
+.trust-item span:first-child{color:var(--gold-light);font-size:0.9rem;}
+.trust-sep{color:rgba(255,255,255,0.2);font-size:1rem;}
+
+/* ABOUT */
+.about{background:var(--white);}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;}
+.about-frame{width:100%;aspect-ratio:3/4;background:linear-gradient(145deg,var(--purple),var(--purple-mid) 50%,var(--pink));border-radius:2px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;}
+.about-frame::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 30% 40%,rgba(201,168,76,0.2) 0%,transparent 60%),radial-gradient(ellipse at 70% 70%,rgba(212,120,138,0.15) 0%,transparent 50%);}
+.about-frame-icon{font-size:6rem;position:relative;z-index:1;opacity:0.6;}
+.about-accent{position:absolute;bottom:-20px;right:-20px;width:120px;height:120px;border:1px solid var(--gold);border-radius:2px;opacity:0.4;}
+.about-visual{position:relative;}
+.about-quote{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-style:italic;color:var(--purple);line-height:1.7;border-left:2px solid var(--gold);padding-left:1.5rem;margin:2rem 0;}
+.founder-body p{font-size:0.97rem;font-weight:300;line-height:1.9;color:var(--text-mid);margin-bottom:1rem;}
+
+/* PROMISE */
+.promise{background:linear-gradient(135deg,#1A0A2E 0%,#3B1F5E 60%,#5C2A5E 100%);}
+.promise-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem;margin-top:3rem;}
+.promise-card{background:rgba(255,255,255,0.06);border:1px solid rgba(201,168,76,0.18);border-radius:2px;padding:2rem 1.5rem;transition:all 0.3s;}
+.promise-card:hover{background:rgba(255,255,255,0.1);transform:translateY(-3px);}
+.promise-card .icon{font-size:1.8rem;margin-bottom:1rem;display:block;}
+.promise-card h3{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--gold-light);margin-bottom:0.6rem;font-weight:400;}
+.promise-card p{font-size:0.83rem;font-weight:300;color:rgba(255,255,255,0.6);line-height:1.7;}
+.promise-statement{text-align:center;margin-top:3.5rem;padding:2.5rem;background:rgba(201,168,76,0.08);border:1px solid rgba(201,168,76,0.2);border-radius:2px;max-width:700px;margin-left:auto;margin-right:auto;}
+.promise-statement p{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-style:italic;color:var(--white);line-height:1.8;}
+.promise-statement .sig{font-family:'Jost',sans-serif;font-size:0.75rem;letter-spacing:0.15em;color:var(--gold-light);margin-top:1rem;display:block;text-transform:uppercase;}
+
+/* EXPERIENCES */
+.experiences{background:var(--cream);}
+.experiences-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem;margin-top:3rem;}
+.exp-card{background:var(--white);padding:2.5rem 2rem;border-radius:2px;border-bottom:2px solid transparent;transition:all 0.3s;position:relative;overflow:hidden;}
+.exp-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--purple),var(--gold));transform:scaleX(0);transform-origin:left;transition:transform 0.4s;}
+.exp-card:hover::before{transform:scaleX(1);}
+.exp-card:hover{transform:translateY(-4px);box-shadow:0 20px 50px rgba(59,31,94,0.1);border-bottom-color:var(--gold);}
+.exp-icon{font-size:2rem;margin-bottom:1rem;display:block;}
+.exp-card h3{font-size:1.15rem;color:var(--purple);margin-bottom:0.75rem;}
+.exp-card p{font-size:0.86rem;font-weight:300;color:var(--text-mid);line-height:1.7;}
+
+/* WHAT TO EXPECT */
+.expect{background:var(--white);}
+.expect-flow{max-width:720px;margin:0 auto;}
+.expect-step{display:flex;gap:2rem;align-items:flex-start;padding:1.8rem 0;border-bottom:1px solid rgba(59,31,94,0.06);}
+.expect-step:last-child{border-bottom:none;}
+.step-icon{flex-shrink:0;width:50px;height:50px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.2rem;}
+.step-icon.i1{background:linear-gradient(135deg,var(--purple),var(--purple-mid));}
+.step-icon.i2{background:linear-gradient(135deg,var(--pink),var(--pink-light));}
+.step-icon.i3{background:linear-gradient(135deg,var(--gold),var(--gold-light));}
+.step-icon.i4{background:linear-gradient(135deg,var(--sage),var(--sage-light));}
+.step-icon.i5{background:linear-gradient(135deg,var(--purple-mid),var(--pink));}
+.step-icon.i6{background:linear-gradient(135deg,var(--pink-light),var(--gold-light));}
+.step-icon.i7{background:linear-gradient(135deg,var(--gold),var(--purple));}
+.step-text h3{font-size:1.15rem;color:var(--purple);margin-bottom:0.4rem;}
+.step-text p{font-size:0.88rem;font-weight:300;color:var(--text-mid);line-height:1.75;}
+
+/* UPCOMING */
+.upcoming{background:var(--purple);}
+.coming-box{margin:3rem auto 0;background:rgba(255,255,255,0.06);border:1px solid rgba(201,168,76,0.3);border-radius:2px;padding:4rem 3rem;text-align:center;max-width:680px;}
+.coming-box .cs-icon{font-size:3rem;margin-bottom:1.5rem;display:block;}
+.coming-box h3{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:300;color:var(--white);margin-bottom:1rem;}
+.coming-box .cs-tag{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--gold-light);font-size:1.05rem;margin-bottom:2rem;display:block;}
+.coming-box p{font-size:0.92rem;font-weight:300;color:rgba(255,255,255,0.65);line-height:1.9;margin-bottom:1.5rem;}
+.retreat-types{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1rem;margin-top:3rem;}
+.rt-card{background:rgba(255,255,255,0.05);border:1px solid rgba(201,168,76,0.15);border-radius:2px;padding:1.5rem;text-align:center;opacity:0.65;}
+.rt-card .rt-icon{font-size:1.4rem;margin-bottom:0.5rem;}
+.rt-card p{font-family:'Cormorant Garamond',serif;font-size:0.95rem;color:var(--white);margin-bottom:0.2rem;}
+.rt-card small{font-size:0.72rem;color:rgba(255,255,255,0.4);}
+
+/* WAITLIST */
+.waitlist{background:linear-gradient(135deg,#FAF6F0,#F0EAF5);}
+.waitlist-wrap{max-width:660px;margin:0 auto;text-align:center;}
+.wl-form{background:var(--white);padding:2.5rem;border-radius:2px;border:1px solid rgba(201,168,76,0.2);box-shadow:0 20px 60px rgba(59,31,94,0.08);text-align:left;margin-top:2rem;}
+.wl-row{display:flex;gap:1rem;}
+.wl-row .fg{flex:1;}
+.fg{display:flex;flex-direction:column;gap:0.4rem;margin-bottom:1rem;}
+.fg label{font-size:0.68rem;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;color:var(--text-mid);}
+.fg input,.fg select{padding:0.85rem 1.1rem;border:1px solid rgba(59,31,94,0.15);border-radius:2px;font-family:'Jost',sans-serif;font-size:0.88rem;font-weight:300;color:var(--text-dark);background:var(--cream);transition:border-color 0.3s;outline:none;width:100%;}
+.fg input:focus,.fg select:focus{border-color:var(--gold);background:var(--white);}
+.wl-consent{font-size:0.78rem;color:var(--text-light);display:flex;align-items:flex-start;gap:0.6rem;margin-bottom:1rem;}
+.wl-consent input[type=checkbox]{margin-top:3px;flex-shrink:0;accent-color:var(--purple);}
+.wl-note{font-size:0.74rem;color:var(--text-light);text-align:center;margin-top:0.75rem;}
+.wl-perks{display:flex;justify-content:center;gap:2rem;flex-wrap:wrap;margin-top:2rem;}
+.perk{display:flex;align-items:center;gap:0.5rem;font-size:0.8rem;font-weight:300;color:var(--text-mid);}
+.perk span:first-child{color:var(--gold);}
+
+/* GALLERY */
+.gallery{background:var(--cream);}
+.gal-grid{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:210px;gap:1rem;margin-top:3rem;}
+.gi{border-radius:2px;overflow:hidden;position:relative;}
+.gi:nth-child(1){grid-column:span 5;grid-row:span 2;}
+.gi:nth-child(2){grid-column:span 4;}
+.gi:nth-child(3){grid-column:span 3;}
+.gi:nth-child(4){grid-column:span 4;}
+.gi:nth-child(5){grid-column:span 3;grid-row:span 2;}
+.gi:nth-child(6){grid-column:span 4;}
+.gi:nth-child(7){grid-column:span 5;}
+.gi:nth-child(8){grid-column:span 4;}
+.gi img{width:100%;height:100%;object-fit:cover;transition:transform 0.6s ease;display:block;}
+.gi:hover img{transform:scale(1.06);}
+.gi-ov{position:absolute;inset:0;background:linear-gradient(to top,rgba(59,31,94,0.55) 0%,transparent 55%);opacity:0;transition:opacity 0.3s;display:flex;align-items:flex-end;padding:1.2rem;}
+.gi:hover .gi-ov{opacity:1;}
+.gi-ov span{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--white);font-size:0.95rem;}
+.g1{background:linear-gradient(145deg,#3B1F5E,#5C3A8A);}
+.g2{background:linear-gradient(145deg,#C4547A,#E8A0B0);}
+.g3{background:linear-gradient(145deg,#C9A84C,#E8D5A3);}
+.g4{background:linear-gradient(145deg,#7A9E7E,#C8DBC9);}
+.g5{background:linear-gradient(145deg,#5C3A8A,#C4547A);}
+.g6{background:linear-gradient(145deg,#2C1A3E,#3B1F5E);}
+.g7{background:linear-gradient(145deg,#E8D5A3,#C9A84C);}
+.g8{background:linear-gradient(145deg,#C8DBC9,#7A9E7E);}
+
+/* COMFORT */
+.comfort{background:linear-gradient(135deg,#F5EEF8,var(--cream));}
+.comfort-inner{max-width:740px;margin:0 auto;text-align:center;}
+.comfort-quote{display:inline-block;background:var(--white);border:1px solid rgba(201,168,76,0.25);border-radius:2px;padding:1.5rem 2.5rem;margin:2rem 0;}
+.comfort-quote p{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.15rem;color:var(--purple);}
+.disclaimer-box{background:rgba(59,31,94,0.04);border-radius:2px;border-left:3px solid var(--gold);padding:1.5rem 2rem;text-align:left;margin-top:2rem;}
+.disclaimer-box p{font-size:0.82rem;font-weight:400;color:var(--text-mid);line-height:1.8;}
+.disclaimer-box strong{color:var(--purple);}
+
+/* WAIVER SECTION */
+.waiver{background:var(--white);}
+.waiver-box{background:var(--cream);border:1px solid rgba(59,31,94,0.1);border-radius:2px;padding:2.5rem;max-width:760px;margin:2rem auto 0;}
+.waiver-box h3{font-size:1.3rem;color:var(--purple);margin-bottom:1rem;}
+.waiver-list{list-style:none;margin:1rem 0;}
+.waiver-list li{padding:0.5rem 0;font-size:0.88rem;font-weight:300;color:var(--text-mid);border-bottom:1px solid rgba(59,31,94,0.06);display:flex;align-items:flex-start;gap:0.75rem;line-height:1.7;}
+.waiver-list li::before{content:'✦';color:var(--gold);font-size:0.7rem;margin-top:4px;flex-shrink:0;}
+.consent-options{display:flex;gap:1rem;flex-wrap:wrap;margin-top:1.2rem;}
+.consent-opt{display:flex;align-items:center;gap:0.5rem;font-size:0.85rem;font-weight:300;color:var(--text-mid);cursor:pointer;}
+.consent-opt input{accent-color:var(--purple);}
+
+/* PRIVATE */
+.private{background:var(--purple);}
+.private-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;}
+.private-cards{display:flex;flex-direction:column;gap:1rem;}
+.pc{background:rgba(255,255,255,0.06);border:1px solid rgba(201,168,76,0.18);border-radius:2px;padding:1.3rem 1.8rem;display:flex;align-items:center;gap:1.2rem;transition:all 0.3s;cursor:default;}
+.pc:hover{background:rgba(255,255,255,0.1);transform:translateX(4px);}
+.pc-icon{font-size:1.4rem;flex-shrink:0;}
+.pc-text p{font-family:'Cormorant Garamond',serif;font-size:1rem;color:var(--white);}
+.pc-text small{font-size:0.74rem;color:rgba(255,255,255,0.4);}
+
+/* COMMUNITY GUIDELINES */
+.guidelines{background:var(--cream);}
+.gl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.2rem;margin-top:2.5rem;}
+.gl-card{background:var(--white);padding:1.8rem;border-radius:2px;text-align:center;border-bottom:2px solid var(--gold);}
+.gl-icon{font-size:1.8rem;margin-bottom:0.8rem;display:block;}
+.gl-card h3{font-size:1rem;color:var(--purple);margin-bottom:0.4rem;}
+.gl-card p{font-size:0.8rem;font-weight:300;color:var(--text-mid);line-height:1.6;}
+
+/* TESTIMONIALS */
+.testimonials{background:var(--white);}
+.test-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem;margin-top:3rem;}
+.test-card{background:var(--cream);border:1px solid rgba(59,31,94,0.07);border-radius:2px;padding:2.5rem;position:relative;overflow:hidden;}
+.test-q{position:absolute;top:1rem;left:1.5rem;font-family:'Cormorant Garamond',serif;font-size:4rem;color:var(--gold);opacity:0.12;line-height:1;}
+.test-text{font-family:'Cormorant Garamond',serif;font-size:1.08rem;font-style:italic;color:var(--purple);line-height:1.8;margin-bottom:1.5rem;position:relative;z-index:1;}
+.test-author{display:flex;align-items:center;gap:1rem;}
+.test-avatar{width:38px;height:38px;border-radius:50%;opacity:0.3;}
+.test-meta p{font-size:0.8rem;font-weight:500;color:var(--text-light);letter-spacing:0.08em;}
+.test-meta small{font-size:0.72rem;color:var(--text-light);}
+
+/* VISION */
+.vision{background:linear-gradient(145deg,var(--purple),#1A0A2E);text-align:center;}
+.vision-body{font-size:1.02rem;font-weight:300;color:rgba(255,255,255,0.7);line-height:1.9;margin-bottom:1.5rem;}
+.vision-quote{font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-style:italic;color:var(--gold-light);line-height:1.6;margin:2.5rem auto;max-width:600px;}
+.flags{display:flex;justify-content:center;align-items:center;gap:1.5rem;margin:2rem 0;font-size:1.5rem;}
+.flag-line{width:60px;height:1px;background:rgba(201,168,76,0.3);}
+
+/* FAQ */
+.faq{background:var(--white);}
+.faq-list{margin-top:3rem;max-width:740px;}
+.faq-item{border-bottom:1px solid rgba(59,31,94,0.09);}
+.faq-q{width:100%;background:none;border:none;padding:1.4rem 0;text-align:left;font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:400;color:var(--purple);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;transition:color 0.3s;}
+.faq-q:hover{color:var(--gold);}
+.faq-icon{color:var(--gold);font-size:1.1rem;flex-shrink:0;}
+.faq-a{max-height:0;overflow:hidden;transition:max-height 0.4s ease,padding 0.3s;}
+.faq-a.open{max-height:400px;padding-bottom:1.5rem;}
+.faq-a p{font-size:0.9rem;font-weight:300;color:var(--text-mid);line-height:1.8;}
+
+/* CONTACT */
+.contact{background:linear-gradient(145deg,var(--purple),#2C1A3E);}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;margin-top:3rem;align-items:start;}
+.cf input,.cf textarea{padding:0.88rem 1.1rem;border:1px solid rgba(255,255,255,0.14);border-radius:2px;font-family:'Jost',sans-serif;font-size:0.88rem;font-weight:300;color:var(--white);background:rgba(255,255,255,0.07);transition:border-color 0.3s;outline:none;width:100%;margin-bottom:1rem;}
+.cf input::placeholder,.cf textarea::placeholder{color:rgba(255,255,255,0.3);}
+.cf input:focus,.cf textarea:focus{border-color:var(--gold);background:rgba(255,255,255,0.1);}
+.cf textarea{min-height:110px;resize:vertical;}
+.ci h3{font-family:'Cormorant Garamond',serif;font-size:1.7rem;font-weight:300;color:var(--white);margin-bottom:1rem;}
+.ci p{font-size:0.88rem;font-weight:300;color:rgba(255,255,255,0.6);line-height:1.8;margin-bottom:1.5rem;}
+.nl-box{background:rgba(201,168,76,0.1);border:1px solid rgba(201,168,76,0.25);border-radius:2px;padding:1.8rem;margin-bottom:1.8rem;}
+.nl-box h4{font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--gold-light);margin-bottom:0.4rem;}
+.nl-box p{font-size:0.8rem;color:rgba(255,255,255,0.45);margin-bottom:1rem;}
+.nl-row{display:flex;gap:0.5rem;}
+.nl-row input{flex:1;padding:0.72rem 1rem;border:1px solid rgba(255,255,255,0.15);border-radius:2px;background:rgba(255,255,255,0.07);color:var(--white);font-family:'Jost',sans-serif;font-size:0.83rem;outline:none;}
+.nl-row input::placeholder{color:rgba(255,255,255,0.3);}
+.nl-row button{padding:0.72rem 1.4rem;background:var(--gold);color:var(--white);border:none;border-radius:2px;font-family:'Jost',sans-serif;font-size:0.72rem;font-weight:500;letter-spacing:0.15em;text-transform:uppercase;cursor:pointer;transition:background 0.3s;white-space:nowrap;}
+.nl-row button:hover{background:var(--pink);}
+.social-row{display:flex;gap:0.8rem;margin-top:1rem;}
+.soc{width:40px;height:40px;border:1px solid rgba(255,255,255,0.18);border-radius:2px;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,0.55);text-decoration:none;font-size:0.85rem;transition:all 0.3s;}
+.soc:hover{border-color:var(--gold);color:var(--gold);background:rgba(201,168,76,0.1);}
+
+/* LEGAL MODAL */
+.modal-overlay{position:fixed;inset:0;background:rgba(20,10,40,0.85);z-index:1000;display:none;align-items:center;justify-content:center;padding:1rem;}
+.modal-overlay.open{display:flex;}
+.modal{background:var(--white);border-radius:2px;max-width:700px;width:100%;max-height:85vh;overflow-y:auto;padding:3rem;}
+.modal h2{font-size:1.8rem;color:var(--purple);margin-bottom:0.5rem;}
+.modal .modal-date{font-size:0.75rem;color:var(--text-light);letter-spacing:0.1em;margin-bottom:2rem;text-transform:uppercase;}
+.modal h3{font-size:1.1rem;color:var(--purple);margin:1.5rem 0 0.5rem;}
+.modal p,.modal li{font-size:0.88rem;font-weight:300;color:var(--text-mid);line-height:1.9;margin-bottom:0.75rem;}
+.modal ul{padding-left:1.5rem;margin-bottom:1rem;}
+.modal-close{position:sticky;top:0;float:right;background:var(--purple);color:var(--white);border:none;border-radius:2px;padding:0.4rem 1rem;cursor:pointer;font-family:'Jost',sans-serif;font-size:0.75rem;letter-spacing:0.1em;margin-bottom:1rem;}
+
+/* FOOTER */
+footer{background:#0F0620;padding:3.5rem 4rem 2rem;}
+.footer-top{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;margin-bottom:2.5rem;}
+.footer-brand .fl{font-family:'Cormorant Garamond',serif;font-size:1.4rem;color:var(--white);opacity:0.8;}
+.footer-brand .fl span{color:var(--gold);}
+.footer-brand p{font-size:0.8rem;font-weight:300;color:rgba(255,255,255,0.35);line-height:1.8;margin-top:0.75rem;max-width:260px;}
+.footer-col h4{font-size:0.68rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold-light);margin-bottom:1rem;opacity:0.8;}
+.footer-col a{display:block;font-size:0.8rem;font-weight:300;color:rgba(255,255,255,0.35);text-decoration:none;margin-bottom:0.5rem;transition:color 0.3s;cursor:pointer;}
+.footer-col a:hover{color:var(--gold-light);}
+.footer-bottom{border-top:1px solid rgba(255,255,255,0.06);padding-top:1.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;}
+.footer-bottom p{font-size:0.72rem;color:rgba(255,255,255,0.25);}
+.footer-bottom .tagline{font-family:'Cormorant Garamond',serif;font-style:italic;color:rgba(201,168,76,0.4);font-size:0.9rem;}
+.women-owned{display:inline-flex;align-items:center;gap:0.4rem;font-size:0.68rem;letter-spacing:0.12em;text-transform:uppercase;color:rgba(201,168,76,0.5);border:1px solid rgba(201,168,76,0.2);padding:0.3rem 0.8rem;border-radius:20px;}
+
+/* MOBILE */
+@media(max-width:900px){
+  nav{padding:1rem 1.5rem;}
+  .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:rgba(250,246,240,0.98);flex-direction:column;gap:0;padding:1rem 0;border-bottom:1px solid rgba(201,168,76,0.2);}
+  .nav-links.open{display:flex;}
+  .nav-links li{border-bottom:1px solid rgba(59,31,94,0.05);}
+  .nav-links a{display:block;padding:0.9rem 2rem;}
+  .hamburger{display:flex;}
+  .about-grid,.contact-grid,.private-grid{grid-template-columns:1fr;gap:3rem;}
+  .gal-grid{grid-template-columns:1fr 1fr;grid-auto-rows:160px;}
+  .gi{grid-column:span 1!important;grid-row:span 1!important;}
+  .trust-inner{gap:1rem;}
+  .trust-sep{display:none;}
+  .footer-top{grid-template-columns:1fr 1fr;gap:2rem;}
+  footer{padding:2.5rem 1.5rem 1.5rem;}
+  .footer-bottom{flex-direction:column;text-align:center;}
+  .wl-row{flex-direction:column;}
+}
+@media(max-width:480px){
+  section{padding:4rem 1.2rem;}
+  .coming-box{padding:2.5rem 1.5rem;}
+  .footer-top{grid-template-columns:1fr;}
+  .gal-grid{grid-template-columns:1fr;grid-auto-rows:180px;}
+  .hero h1{font-size:2.5rem;}
+}
+/* Keyboard focus */
+a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:2px;}
+/* Smooth img loading */
+img{display:block;max-width:100%;height:auto;}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="main-nav">
+  <a href="#home" class="nav-logo">Sacred Bloom <span>Retreat</span></a>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#experiences">Experiences</a></li>
+    <li><a href="#upcoming">Retreats</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#waitlist" class="nav-cta">Join Waitlist</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <div class="petal"></div>
+    <div class="petal"></div>
+    <div class="petal"></div>
+  </div>
+  <div class="hero-content">
+    <p class="hero-welcome" style="font-family:'Cormorant Garamond',serif;font-size:1.05rem;font-style:italic;color:rgba(232,213,163,0.88);letter-spacing:0.15em;margin-bottom:1.6rem;animation:welcomeSeq 5s ease forwards;" aria-live="polite">Welcome. You are safe here.</p>
+    <p class="hero-eyebrow">✦  Women's Wellness Retreats  ✦  Boston & New England  ✦</p>
+    <h1>A Sacred Space to <em>Heal,</em> Rest & Bloom</h1>
+    <p class="hero-sub">Intimate healing experiences for women — where every layer of you is welcome, every wound is held with care, and you are never asked to be anything other than exactly who you are.</p>
+    <p class="hero-tagline">Heal. Bloom. Rise.</p>
+    <div class="hero-badges">
+      <span class="hero-badge">Women-Owned Business</span>
+      <span class="hero-badge">Max 8 Women Per Retreat</span>
+      <span class="hero-badge">Founded by Iesha Levers</span>
+    </div>
+    <div class="hero-buttons">
+      <a href="#waitlist" class="btn-primary">Join the Waitlist</a>
+      <a href="#expect" class="btn-outline">What to Expect</a>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST STRIP -->
+<div class="trust-strip">
+  <div class="trust-inner">
+    <div class="trust-item"><span>🌸</span><span>Women-Owned & Founded</span></div>
+    <span class="trust-sep">|</span>
+    <div class="trust-item"><span>✦</span><span>Intimate Groups — Max 8 Women</span></div>
+    <span class="trust-sep">|</span>
+    <div class="trust-item"><span>🕯️</span><span>Thoughtfully Curated Experiences</span></div>
+    <span class="trust-sep">|</span>
+    <div class="trust-item"><span>🌿</span><span>Confidential & Judgment-Free</span></div>
+    <span class="trust-sep">|</span>
+    <div class="trust-item"><span>🇯🇲</span><span>Building Toward Jamaica</span></div>
+  </div>
+</div>
+
+<!-- ABOUT / FOUNDER -->
+<section class="about" id="about">
+  <div class="si">
+    <div class="about-grid">
+      <div class="about-visual reveal">
+        <div class="about-frame"><span class="about-frame-icon">🌸</span></div>
+        <div class="about-accent"></div>
+      </div>
+      <div class="reveal">
+        <span class="eyebrow">Meet the Founder</span>
+        <h2 class="stitle">A Message from Iesha</h2>
+        <div class="divider"></div>
+        <div class="about-quote">"I created Sacred Bloom Retreat because I believe every woman deserves a safe space to pause, heal, reconnect with herself, and remember who she is."</div>
+        <div class="founder-body">
+          <p>Hi, I'm Iesha Levers, founder of Sacred Bloom Retreat.</p>
+          <p>Sacred Bloom was born from my own journey — through hardship, healing, faith, and personal growth. I know what it feels like to carry the weight of the world quietly, to keep showing up for everyone else while searching, in private, for somewhere safe to land.</p>
+          <p>That place didn't exist the way I needed it to. So I decided to build it.</p>
+          <p>My vision is to create beautiful, intimate experiences where women feel truly seen, deeply supported, and free to rest, reflect, and bloom into the next chapter of their lives. Today, Sacred Bloom hosts carefully curated pop-up retreats in beautiful venues throughout Boston and New England.</p>
+          <p style="color:var(--sage);font-style:italic;">My long-term dream is to open a permanent Sacred Bloom sanctuary in Jamaica — where women from around the world can come to rest, heal, and reconnect with nature on the island where I was born.</p>
+        </div>
+        <br/>
+        <a href="#waitlist" class="btn-purple">Join Our Community</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OUR PROMISE -->
+<section class="promise" id="promise">
+  <div class="si">
+    <div class="reveal" style="text-align:center;max-width:620px;margin:0 auto 3rem;">
+      <span class="eyebrow" style="color:var(--gold-light);">Our Commitment to You</span>
+      <h2 class="stitle" style="color:var(--white);">Our Promise to Every Woman</h2>
+      <div class="divider divider-c" style="background:var(--gold-light);"></div>
+      <p style="font-size:1rem;font-weight:300;color:rgba(255,255,255,0.7);line-height:1.9;">Before you walk through the door, we want you to know: you belong here. Exactly as you are. With everything you are carrying.</p>
+    </div>
+    <div class="promise-grid">
+      <div class="promise-card reveal">
+        <span class="icon">🤍</span>
+        <h3>No Pressure to Share</h3>
+        <p>You are never required to speak, share, or explain yourself. Silence is always welcome. Your presence is enough.</p>
+      </div>
+      <div class="promise-card reveal">
+        <span class="icon">🌿</span>
+        <h3>Your Pace is Perfect</h3>
+        <p>Healing does not follow a schedule. You move at the pace that is right for you — always. Every practice is an invitation, never a requirement.</p>
+      </div>
+      <div class="promise-card reveal">
+        <span class="icon">🔒</span>
+        <h3>Full Confidentiality</h3>
+        <p>What is shared in the circle stays in the circle. Every woman in the space agrees to hold what is shared with complete discretion.</p>
+      </div>
+      <div class="promise-card reveal">
+        <span class="icon">💜</span>
+        <h3>Radical Compassion</h3>
+        <p>There is no wrong way to feel here. Tears are welcome. Laughter is welcome. Anger is welcome. Every emotion is honored without judgment.</p>
+      </div>
+      <div class="promise-card reveal">
+        <span class="icon">🌸</span>
+        <h3>Every Woman Belongs</h3>
+        <p>Every age, every background, every culture, every body, every healing journey. Sacred Bloom was built for all of us — not a version of us that performs being okay.</p>
+      </div>
+      <div class="promise-card reveal">
+        <span class="icon">✨</span>
+        <h3>Emotional Safety First</h3>
+        <p>The space is carefully held by Iesha and her team to ensure every woman feels physically and emotionally safe from the moment she arrives to the moment she leaves.</p>
+      </div>
+    </div>
+    <div class="promise-statement reveal">
+      <p>"You do not have to have it together to walk through our door. You do not have to be ready. You do not have to perform wellness. You only have to arrive — and we will hold the rest."</p>
+      <span class="sig">— Iesha Levers, Founder</span>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCES -->
+<section class="experiences" id="experiences">
+  <div class="si">
+    <div class="reveal">
+      <span class="eyebrow">What Awaits You</span>
+      <h2 class="stitle">The Sacred Bloom Experience</h2>
+      <div class="divider"></div>
+      <p class="sbody">Every retreat is a carefully curated journey through practices that restore, reconnect, and renew. No prior experience necessary — only your willingness to show up for yourself.</p>
+    </div>
+    <div class="experiences-grid">
+      <div class="exp-card reveal"><span class="exp-icon">🫖</span><h3>Tea Ceremony</h3><p>A slow, intentional ceremony using botanical teas — rose petal, jasmine, lavender, and more. A practice of presence and deep self-nourishment.</p></div>
+      <div class="exp-card reveal"><span class="exp-icon">🕯️</span><h3>Candle Color Ritual</h3><p>Each color holds a healing intention. You choose your candle, set your intention, and let the light guide what needs to be released or called in.</p></div>
+      <div class="exp-card reveal"><span class="exp-icon">🎶</span><h3>Sound Bowl Meditation</h3><p>Crystal singing bowls and tuning forks create vibrational healing — dissolving tension, calming the nervous system, releasing what the mind cannot.</p></div>
+      <div class="exp-card reveal"><span class="exp-icon">📓</span><h3>Guided Journaling</h3><p>Sacred prompts designed to reconnect you with your inner self. A gentle, supported practice of reflection, release, and renewal.</p></div>
+      <div class="exp-card reveal"><span class="exp-icon">🧘</span><h3>Breathwork & Movement</h3><p>Guided breathing and gentle somatic movement practices that ground the body, quiet the mind, and open the heart to deeper healing.</p></div>
+      <div class="exp-card reveal"><span class="exp-icon">🌿</span><h3>Healing Circles</h3><p>Intimate women's circles where every voice is welcome, every story is held, and no woman heals alone.</p></div>
+      <div class="exp-card reveal"><span class="exp-icon">✨</span><h3>Vision Board Workshops</h3><p>Clarify your dreams, reclaim your vision, and build a living map of the life you are calling in.</p></div>
+      <div class="exp-card reveal"><span class="exp-icon">💗</span><h3>Self-Love Retreats</h3><p>Full-day and weekend immersions dedicated entirely to you — your rest, your restoration, your relationship with yourself.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SACRED TEA RITUAL -->
+<section style="background:var(--white);padding:6rem 2rem;" id="tea-ritual">
+  <div class="si">
+    <div class="reveal" style="text-align:center;max-width:620px;margin:0 auto 3.5rem;">
+      <span class="eyebrow">The Botanical Tea Ritual</span>
+      <h2 class="stitle">Choose Your Intention</h2>
+      <div class="divider divider-c"></div>
+      <p class="sbody" style="text-align:center;margin:0 auto;">At the start of every Sacred Bloom retreat, each woman is invited to choose a botanical tea that reflects the intention she wishes to carry throughout the experience. There is no right choice — only the one that speaks to where you are today.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem;" class="reveal">
+
+      <div style="background:var(--cream);border:1px solid rgba(212,120,138,0.25);border-top:3px solid var(--pink);border-radius:2px;padding:2rem;">
+        <div style="font-size:1.8rem;margin-bottom:0.8rem;">🌹</div>
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--purple);margin-bottom:0.4rem;">Rose</h3>
+        <p style="font-size:0.7rem;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem;">Self-Love & Heart Opening</p>
+        <p style="font-size:0.82rem;font-weight:300;color:var(--text-mid);line-height:1.7;margin-bottom:0.6rem;"><strong style="color:var(--purple);font-weight:400;">Flavor:</strong> Delicate, lightly floral, softly sweet</p>
+        <p style="font-size:0.82rem;font-weight:300;color:var(--text-mid);line-height:1.7;"><strong style="color:var(--purple);font-weight:400;">Reflection:</strong> <em>"I am worthy of the love I so freely give to others."</em></p>
+      </div>
+
+      <div style="background:var(--cream);border:1px solid rgba(122,158,126,0.25);border-top:3px solid var(--sage);border-radius:2px;padding:2rem;">
+        <div style="font-size:1.8rem;margin-bottom:0.8rem;">💜</div>
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--purple);margin-bottom:0.4rem;">Lavender</h3>
+        <p style="font-size:0.7rem;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem;">Calm & Deep Rest</p>
+        <p style="font-size:0.82rem;font-weight:300;color:var(--text-mid);line-height:1.7;margin-bottom:0.6rem;"><strong style="color:var(--purple);font-weight:400;">Flavor:</strong> Soft, herbal, gently calming</p>
+        <p style="font-size:0.82rem;font-weight:300;color:var(--text-mid);line-height:1.7;"><strong style="color:var(--purple);font-weight:400;">Reflection:</strong> <em>"I give myself permission to rest without guilt."</em></p>
+      </div>
+
+      <div style="background:var(--cream);border:1px solid rgba(201,168,76,0.25);border-top:3px solid var(--gold);border-radius:2px;padding:2rem;">
+        <div style="font-size:1.8rem;margin-bottom:0.8rem;">🌼</div>
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--purple);margin-bottom:0.4rem;">Chamomile</h3>
+        <p style="font-size:0.7rem;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem;">Gentleness & Inner Peace</p>
+        <p style="font-size:0.82rem;font-weight:300;color:var(--text-mid);line-height:1.7;margin-bottom:0.6rem;"><strong style="color:var(--purple);font-weight:400;">Flavor:</strong> Mild, honey-like, warm and soothing</p>
+        <p style="font-size:0.82rem;font-weight:300;color:var(--text-mid);line-height:1.7;"><strong style="color:var(--purple);font-weight:400;">Reflection:</strong> <em>"I am allowed to be gentle with myself today."</em></p>
+      </div>
+
+      <div style="background:var(--cream);border:1px solid rgba(212,120,138,0.25);border-top:3px solid #C4547A;border-radius:2px;padding:2rem;">
+        <div style="font-size:1.8rem;margin-bottom:0.8rem;">🌺</div>
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--purple);margin-bottom:0.4rem;">Hibiscus</h3>
+        <p style="font-size:0.7rem;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem;">Strength & Vitality</p>
+        <p style="font-size:0.82rem;font-weight:300;color:var(--text-mid);line-height:1.7;margin-bottom:0.6rem;"><strong style="color:var(--purple);font-weight:400;">Flavor:</strong> Tart, vibrant, deeply ruby red</p>
+        <p style="font-size:0.82rem;font-weight:300;color:var(--text-mid);line-height:1.7;"><strong style="color:var(--purple);font-weight:400;">Reflection:</strong> <em>"I reclaim my power. I stand fully in who I am."</em></p>
+      </div>
+
+      <div style="background:var(--cream);border:1px solid rgba(122,158,126,0.25);border-top:3px solid var(--sage);border-radius:2px;padding:2rem;">
+        <div style="font-size:1.8rem;margin-bottom:0.8rem;">🌿</div>
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--purple);margin-bottom:0.4rem;">Peppermint</h3>
+        <p style="font-size:0.7rem;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem;">Clarity & Fresh Beginnings</p>
+        <p style="font-size:0.82rem;font-weight:300;color:var(--text-mid);line-height:1.7;margin-bottom:0.6rem;"><strong style="color:var(--purple);font-weight:400;">Flavor:</strong> Cool, crisp, refreshingly clean</p>
+        <p style="font-size:0.82rem;font-weight:300;color:var(--text-mid);line-height:1.7;"><strong style="color:var(--purple);font-weight:400;">Reflection:</strong> <em>"I clear what no longer serves me. I welcome what is new."</em></p>
+      </div>
+
+      <div style="background:var(--cream);border:1px solid rgba(201,168,76,0.25);border-top:3px solid var(--gold);border-radius:2px;padding:2rem;">
+        <div style="font-size:1.8rem;margin-bottom:0.8rem;">🌸</div>
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--purple);margin-bottom:0.4rem;">Jasmine</h3>
+        <p style="font-size:0.7rem;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem;">Joy & Feminine Energy</p>
+        <p style="font-size:0.82rem;font-weight:300;color:var(--text-mid);line-height:1.7;margin-bottom:0.6rem;"><strong style="color:var(--purple);font-weight:400;">Flavor:</strong> Fragrant, sweetly floral, uplifting</p>
+        <p style="font-size:0.82rem;font-weight:300;color:var(--text-mid);line-height:1.7;"><strong style="color:var(--purple);font-weight:400;">Reflection:</strong> <em>"I am allowed to feel joy. I am allowed to bloom."</em></p>
+      </div>
+
+      <div style="background:var(--cream);border:1px solid rgba(59,31,94,0.15);border-top:3px solid var(--purple);border-radius:2px;padding:2rem;">
+        <div style="font-size:1.8rem;margin-bottom:0.8rem;">🍂</div>
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--purple);margin-bottom:0.4rem;">Clove</h3>
+        <p style="font-size:0.7rem;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem;">Grounding & Protection</p>
+        <p style="font-size:0.82rem;font-weight:300;color:var(--text-mid);line-height:1.7;margin-bottom:0.6rem;"><strong style="color:var(--purple);font-weight:400;">Flavor:</strong> Warm, spiced, deeply earthy</p>
+        <p style="font-size:0.82rem;font-weight:300;color:var(--text-mid);line-height:1.7;"><strong style="color:var(--purple);font-weight:400;">Reflection:</strong> <em>"I am rooted. I am safe. I am held."</em></p>
+      </div>
+
+      <div style="background:var(--cream);border:1px solid rgba(59,31,94,0.15);border-top:3px solid var(--purple-mid);border-radius:2px;padding:2rem;">
+        <div style="font-size:1.8rem;margin-bottom:0.8rem;">🌾</div>
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--purple);margin-bottom:0.4rem;">Clove & Fenugreek</h3>
+        <p style="font-size:0.7rem;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem;">Nourishment & Restoration</p>
+        <p style="font-size:0.82rem;font-weight:300;color:var(--text-mid);line-height:1.7;margin-bottom:0.6rem;"><strong style="color:var(--purple);font-weight:400;">Flavor:</strong> Rich, warming, slightly sweet and spiced</p>
+        <p style="font-size:0.82rem;font-weight:300;color:var(--text-mid);line-height:1.7;"><strong style="color:var(--purple);font-weight:400;">Reflection:</strong> <em>"I nourish my body. I restore what has been depleted."</em></p>
+      </div>
+
+      <div style="background:var(--cream);border:1px solid rgba(201,168,76,0.25);border-top:3px solid var(--gold);border-radius:2px;padding:2rem;">
+        <div style="font-size:1.8rem;margin-bottom:0.8rem;">🍋</div>
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--purple);margin-bottom:0.4rem;">Lemon & Ginger</h3>
+        <p style="font-size:0.7rem;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem;">Courage & Awakening</p>
+        <p style="font-size:0.82rem;font-weight:300;color:var(--text-mid);line-height:1.7;margin-bottom:0.6rem;"><strong style="color:var(--purple);font-weight:400;">Flavor:</strong> Bright, zesty, warming with a gentle kick</p>
+        <p style="font-size:0.82rem;font-weight:300;color:var(--text-mid);line-height:1.7;"><strong style="color:var(--purple);font-weight:400;">Reflection:</strong> <em>"I am awake. I am brave. I am ready to begin."</em></p>
+      </div>
+
+    </div>
+    <div class="reveal" style="max-width:680px;margin:3rem auto 0;background:rgba(59,31,94,0.04);border-left:3px solid var(--gold);border-radius:2px;padding:1.5rem 2rem;">
+      <p style="font-size:0.8rem;font-weight:300;color:var(--text-mid);line-height:1.8;"><strong style="color:var(--purple);">Wellness Note:</strong> The botanical teas offered at Sacred Bloom Retreat are part of a mindful wellness and reflection experience. They are not intended to diagnose, treat, cure, or prevent any medical condition and are not a substitute for medical care. Please inform us of any allergies or sensitivities before your retreat.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SACRED CANDLE RITUAL -->
+<section style="background:linear-gradient(145deg,#1A0A2E,#3B1F5E);padding:6rem 2rem;" id="candle-ritual">
+  <div class="si">
+    <div class="reveal" style="text-align:center;max-width:620px;margin:0 auto 3.5rem;">
+      <span class="eyebrow" style="color:var(--gold-light);">The Candle Intention Ritual</span>
+      <h2 class="stitle" style="color:var(--white);">Choose Your Light</h2>
+      <div class="divider divider-c" style="background:var(--gold-light);"></div>
+      <p style="font-size:1rem;font-weight:300;color:rgba(255,255,255,0.7);line-height:1.9;max-width:560px;margin:0 auto;">At Sacred Bloom, each woman chooses a candle color that represents the intention she wishes to carry during the retreat. There is no wrong choice — only the color that speaks to your heart today. The candle ritual is symbolic, designed for personal reflection and intention-setting.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem;" class="reveal">
+
+      <div style="background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:2px;padding:2rem;transition:all 0.3s;" onmouseover="this.style.background='rgba(255,255,255,0.12)'" onmouseout="this.style.background='rgba(255,255,255,0.07)'">
+        <div style="font-size:2rem;margin-bottom:1rem;">🤍</div>
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--white);margin-bottom:0.4rem;">White</h3>
+        <p style="font-size:0.72rem;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold-light);margin-bottom:1rem;">Peace  ✦  New Beginnings</p>
+        <p style="font-size:0.85rem;font-weight:300;color:rgba(255,255,255,0.62);line-height:1.75;">For the woman who is ready to release the old and step into something new. White holds space for clarity, fresh starts, and quiet inner peace.</p>
+      </div>
+
+      <div style="background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:2px;padding:2rem;transition:all 0.3s;" onmouseover="this.style.background='rgba(255,255,255,0.12)'" onmouseout="this.style.background='rgba(255,255,255,0.07)'">
+        <div style="font-size:2rem;margin-bottom:1rem;">💖</div>
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--white);margin-bottom:0.4rem;">Pink</h3>
+        <p style="font-size:0.72rem;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold-light);margin-bottom:1rem;">Self-Love  ✦  Compassion</p>
+        <p style="font-size:0.85rem;font-weight:300;color:rgba(255,255,255,0.62);line-height:1.75;">For the woman who is learning to turn her love and care inward. Pink is the color of the heart healing — tender, brave, and beautifully human.</p>
+      </div>
+
+      <div style="background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:2px;padding:2rem;transition:all 0.3s;" onmouseover="this.style.background='rgba(255,255,255,0.12)'" onmouseout="this.style.background='rgba(255,255,255,0.07)'">
+        <div style="font-size:2rem;margin-bottom:1rem;">💜</div>
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--white);margin-bottom:0.4rem;">Purple</h3>
+        <p style="font-size:0.72rem;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold-light);margin-bottom:1rem;">Spiritual Growth  ✦  Reflection</p>
+        <p style="font-size:0.85rem;font-weight:300;color:rgba(255,255,255,0.62);line-height:1.75;">For the woman seeking depth, wisdom, and connection to something greater than herself. Purple invites stillness, intuition, and inner truth.</p>
+      </div>
+
+      <div style="background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:2px;padding:2rem;transition:all 0.3s;" onmouseover="this.style.background='rgba(255,255,255,0.12)'" onmouseout="this.style.background='rgba(255,255,255,0.07)'">
+        <div style="font-size:2rem;margin-bottom:1rem;">💛</div>
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--white);margin-bottom:0.4rem;">Gold</h3>
+        <p style="font-size:0.72rem;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold-light);margin-bottom:1rem;">Gratitude  ✦  Hope  ✦  Abundance</p>
+        <p style="font-size:0.85rem;font-weight:300;color:rgba(255,255,255,0.62);line-height:1.75;">For the woman stepping into her worth and calling in what she deserves. Gold is the light of possibility, abundance, and trusting what is ahead.</p>
+      </div>
+
+      <div style="background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:2px;padding:2rem;transition:all 0.3s;" onmouseover="this.style.background='rgba(255,255,255,0.12)'" onmouseout="this.style.background='rgba(255,255,255,0.07)'">
+        <div style="font-size:2rem;margin-bottom:1rem;">💚</div>
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--white);margin-bottom:0.4rem;">Green</h3>
+        <p style="font-size:0.72rem;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold-light);margin-bottom:1rem;">Growth  ✦  Renewal</p>
+        <p style="font-size:0.85rem;font-weight:300;color:rgba(255,255,255,0.62);line-height:1.75;">For the woman who is growing through what she is going through. Green holds the energy of healing, expansion, and the courage to keep blooming.</p>
+      </div>
+
+      <div style="background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:2px;padding:2rem;transition:all 0.3s;" onmouseover="this.style.background='rgba(255,255,255,0.12)'" onmouseout="this.style.background='rgba(255,255,255,0.07)'">
+        <div style="font-size:2rem;margin-bottom:1rem;">💙</div>
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--white);margin-bottom:0.4rem;">Blue</h3>
+        <p style="font-size:0.72rem;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold-light);margin-bottom:1rem;">Serenity  ✦  Honest Communication</p>
+        <p style="font-size:0.85rem;font-weight:300;color:rgba(255,255,255,0.62);line-height:1.75;">For the woman ready to speak her truth, find her voice, or simply rest in calm. Blue is the color of clarity, trust, and peaceful presence.</p>
+      </div>
+
+    </div>
+    <div class="reveal" style="text-align:center;margin-top:3rem;">
+      <p style="font-family:'Cormorant Garamond',serif;font-size:1.15rem;font-style:italic;color:rgba(232,213,163,0.75);">The candles used in Sacred Bloom rituals are handcrafted by Iesha Levers through Coco's Natural.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTINUE THE RITUAL AT HOME -->
+<section style="background:var(--cream);padding:6rem 2rem;" id="cocos-natural">
+  <div class="si">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;" class="reveal">
+      <div>
+        <span class="eyebrow">Sister Brand</span>
+        <h2 class="stitle">Continue the Ritual at Home</h2>
+        <div class="divider"></div>
+        <p style="font-size:1rem;font-weight:300;line-height:1.9;color:var(--text-mid);margin-bottom:1.2rem;">The handcrafted candles, botanical soaps, and shea body butters you experience at Sacred Bloom retreats are made by Iesha Levers through her sister brand, <strong style="color:var(--purple);font-weight:400;">Coco's Natural</strong>.</p>
+        <p style="font-size:1rem;font-weight:300;line-height:1.9;color:var(--text-mid);margin-bottom:1.2rem;">Each product is made by hand, with intention, using natural ingredients — so you can carry the feeling of Sacred Bloom home with you and back into your daily life.</p>
+        <p style="font-size:0.95rem;font-weight:300;line-height:1.9;color:var(--text-mid);margin-bottom:2rem;font-style:italic;color:var(--sage);">Every Sacred Bloom gift bag includes a handcrafted candle, Coco's Natural soap, and a small jar of shea body butter — yours to keep.</p>
+        <a href="https://cocosnatural.com/" target="_blank" rel="noopener noreferrer" class="btn-purple">Shop Coco's Natural →</a>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:1.2rem;">
+        <div style="background:var(--white);border:1px solid rgba(59,31,94,0.08);border-radius:2px;padding:1.8rem;display:flex;align-items:center;gap:1.5rem;">
+          <span style="font-size:2rem;flex-shrink:0;">🕯️</span>
+          <div>
+            <p style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--purple);margin-bottom:0.3rem;">Handcrafted Candles</p>
+            <p style="font-size:0.82rem;font-weight:300;color:var(--text-mid);">Made by hand with natural wax, botanicals, and intention.</p>
+          </div>
+        </div>
+        <div style="background:var(--white);border:1px solid rgba(59,31,94,0.08);border-radius:2px;padding:1.8rem;display:flex;align-items:center;gap:1.5rem;">
+          <span style="font-size:2rem;flex-shrink:0;">🧼</span>
+          <div>
+            <p style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--purple);margin-bottom:0.3rem;">Natural Soap</p>
+            <p style="font-size:0.82rem;font-weight:300;color:var(--text-mid);">Handmade bars crafted with natural ingredients for the skin.</p>
+          </div>
+        </div>
+        <div style="background:var(--white);border:1px solid rgba(59,31,94,0.08);border-radius:2px;padding:1.8rem;display:flex;align-items:center;gap:1.5rem;">
+          <span style="font-size:2rem;flex-shrink:0;">🌿</span>
+          <div>
+            <p style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--purple);margin-bottom:0.3rem;">Shea Body Butter</p>
+            <p style="font-size:0.82rem;font-weight:300;color:var(--text-mid);">Small-batch body butter made with natural butters and botanicals.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT TO EXPECT -->
+<section class="expect" id="expect">
+  <div class="si">
+    <div class="reveal" style="text-align:center;max-width:580px;margin:0 auto 3.5rem;">
+      <span class="eyebrow">Your Day With Us</span>
+      <h2 class="stitle">What to Expect</h2>
+      <div class="divider divider-c"></div>
+      <p class="sbody" style="text-align:center;margin:0 auto;">From the moment you arrive, everything is prepared for you. All you have to do is show up.</p>
+    </div>
+    <div class="expect-flow">
+      <div class="expect-step reveal"><div class="step-icon i1">🕯️</div><div class="step-text"><h3>Arrive into a calm, candlelit space</h3><p>Soft music. Warm candlelight. Flowers. The room is already holding you before you walk through the door. There is nothing to do and nowhere to be except here.</p></div></div>
+      <div class="expect-step reveal"><div class="step-icon i2">🫖</div><div class="step-text"><h3>Herbal tea welcome</h3><p>A cup of rose petal, jasmine, or lavender tea is waiting for you. The tea ceremony begins your journey inward — slowly, gently, with intention and presence.</p></div></div>
+      <div class="expect-step reveal"><div class="step-icon i3">✨</div><div class="step-text"><h3>Intention-setting candle ritual</h3><p>You choose a candle whose color speaks to where you are today. You light it, set your intention quietly, and let the circle hold it with you.</p></div></div>
+      <div class="expect-step reveal"><div class="step-icon i4">📓</div><div class="step-text"><h3>Guided journaling</h3><p>Sacred prompts invite you inward. Write what you have been carrying. What you are ready to release. What you are calling in. This is your page — no one reads it but you.</p></div></div>
+      <div class="expect-step reveal"><div class="step-icon i5">🎶</div><div class="step-text"><h3>Sound bowl meditation</h3><p>Lie down, close your eyes, and let the vibration of the crystal singing bowls move through your body. This is where the nervous system finally exhales.</p></div></div>
+      <div class="expect-step reveal"><div class="step-icon i6">💗</div><div class="step-text"><h3>Gentle sharing circle</h3><p>An optional circle where women share and witness one another. Participation is always by choice. Sometimes the most healing thing is simply being in a room where someone else says what you have felt alone.</p></div></div>
+      <div class="expect-step reveal"><div class="step-icon i7">🌸</div><div class="step-text"><h3>Closing reflection & your gift</h3><p>A gentle closing ritual to seal the experience. You leave with a handcrafted Coco's Natural gift bag — candle, soap, body butter, and a tin of your chosen tea — and something harder to name but unmistakable to feel.</p></div></div>
+    </div>
+    <div class="reveal" style="text-align:center;margin-top:3.5rem;">
+      <a href="#waitlist" class="btn-purple">Reserve Your Spot on the Waitlist</a>
+    </div>
+  </div>
+</section>
+
+<!-- UPCOMING -->
+<section class="upcoming" id="upcoming">
+  <div class="si">
+    <div class="reveal" style="text-align:center;">
+      <span class="eyebrow" style="color:var(--gold-light);">Upcoming Retreats</span>
+      <h2 class="stitle" style="color:var(--white);">Reserve Your Sacred Space</h2>
+      <div class="divider divider-c" style="background:var(--gold-light);"></div>
+    </div>
+    <div class="coming-box reveal">
+      <span class="cs-icon">🌸</span>
+      <h3>Retreat Dates Coming Soon</h3>
+      <span class="cs-tag">Something sacred is being prepared for you.</span>
+      <p>Sacred Bloom is carefully finalizing our first retreat schedule for Boston and New England. We are selecting the right venues, dates, and offerings to give every woman the most beautiful, intentional experience possible.</p>
+      <p>Join our waitlist to be the first to know — waitlist members receive priority access and exclusive early bird pricing before spots open to the public.</p>
+      <a href="#waitlist" class="btn-primary">Join the Sacred Bloom Waitlist</a>
+    </div>
+    <div class="retreat-types">
+      <div class="rt-card"><div class="rt-icon">🌅</div><p>Day Retreats</p><small>Boston & New England</small></div>
+      <div class="rt-card"><div class="rt-icon">🌙</div><p>Weekend Immersions</p><small>New England</small></div>
+      <div class="rt-card"><div class="rt-icon">🌺</div><p>Private Group Retreats</p><small>Custom experiences</small></div>
+      <div class="rt-card"><div class="rt-icon">🏢</div><p>Corporate Wellness</p><small>Team experiences</small></div>
+      <div class="rt-card"><div class="rt-icon">🇯🇲</div><p>Jamaica Retreats</p><small>Future vision</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- WAITLIST -->
+<section class="waitlist" id="waitlist">
+  <div class="si">
+    <div class="waitlist-wrap">
+      <span class="eyebrow" style="display:block;text-align:center;">Be First to Know</span>
+      <h2 class="stitle" style="text-align:center;">Join the Sacred Bloom Waitlist</h2>
+      <div class="divider divider-c"></div>
+      <p class="sbody" style="text-align:center;margin:0 auto 2rem;">New retreat dates are on the way. Join our community and receive priority access before spots open to the public — plus healing resources and updates from Iesha.</p>
+      <div class="wl-form reveal">
+        <div class="wl-row">
+          <div class="fg"><label>First Name</label><input type="text" placeholder="Your first name" /></div>
+          <div class="fg"><label>Last Name</label><input type="text" placeholder="Your last name" /></div>
+        </div>
+        <div class="fg"><label>Email Address</label><input type="email" placeholder="your@email.com" /></div>
+        <div class="fg">
+          <label>What type of retreat interests you?</label>
+          <select>
+            <option value="">— Select an option —</option>
+            <option>Day Retreat (3–4 hours)</option>
+            <option>Weekend Immersion</option>
+            <option>Private Group Retreat</option>
+            <option>Corporate Wellness</option>
+            <option>Jamaica Retreat (future)</option>
+            <option>All of the above — surprise me</option>
+          </select>
+        </div>
+        <div class="wl-consent">
+          <input type="checkbox" id="consent" />
+          <label for="consent" style="font-size:0.78rem;color:var(--text-mid);cursor:pointer;">I agree to receive email updates from Sacred Bloom Retreat. I can unsubscribe at any time. View our <a href="#" onclick="openModal('privacy')" style="color:var(--purple);">Privacy Policy</a>.</label>
+        </div>
+        <button class="btn-purple" style="width:100%;padding:1.1rem;">Join the Waitlist  ✦</button>
+        <p class="wl-note">No spam. Only sacred updates. Unsubscribe anytime.</p>
+      </div>
+      <div class="wl-perks">
+        <div class="perk"><span>✦</span><span>Priority booking access</span></div>
+        <div class="perk"><span>✦</span><span>Early bird pricing</span></div>
+        <div class="perk"><span>✦</span><span>Healing inspiration from Iesha</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="si">
+    <div class="reveal">
+      <span class="eyebrow">The Sacred Bloom Aesthetic</span>
+      <h2 class="stitle">Step Into the Experience</h2>
+      <div class="divider"></div>
+      <p class="sbody">A glimpse into the beauty, stillness, and sacred energy that awaits you at every Sacred Bloom retreat.</p>
+    </div>
+    <div class="gal-grid reveal">
+      <div class="gi g1"><img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?w=800&q=80&fit=crop" alt="Women in healing circle" onerror="this.style.display='none'"/><div class="gi-ov"><span>Healing Circle</span></div></div>
+      <div class="gi g2"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80&fit=crop" alt="Tea ceremony" onerror="this.style.display='none'"/><div class="gi-ov"><span>Tea Ceremony</span></div></div>
+      <div class="gi g3"><img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=500&q=80&fit=crop" alt="Candles" onerror="this.style.display='none'"/><div class="gi-ov"><span>Candle Ritual</span></div></div>
+      <div class="gi g4"><img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600&q=80&fit=crop" alt="Yoga" onerror="this.style.display='none'"/><div class="gi-ov"><span>Movement & Breath</span></div></div>
+      <div class="gi g5"><img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=500&q=80&fit=crop" alt="Nature" onerror="this.style.display='none'"/><div class="gi-ov"><span>Nature & Botanicals</span></div></div>
+      <div class="gi g6"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&q=80&fit=crop" alt="Sound healing" onerror="this.style.display='none'"/><div class="gi-ov"><span>Sound Healing</span></div></div>
+      <div class="gi g7"><img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=800&q=80&fit=crop" alt="Journaling" onerror="this.style.display='none'"/><div class="gi-ov"><span>Sacred Journaling</span></div></div>
+      <div class="gi g8"><img src="https://images.unsplash.com/photo-1490730141103-6cac27aaab94?w=600&q=80&fit=crop" alt="Sisterhood" onerror="this.style.display='none'"/><div class="gi-ov"><span>Sisterhood</span></div></div>
+    </div>
+    <p style="text-align:center;margin-top:1.5rem;font-size:0.76rem;color:var(--text-light);font-style:italic;">Photos are representative of the Sacred Bloom experience. Real retreat photography coming soon.</p>
+  </div>
+</section>
+
+<!-- YOUR COMFORT -->
+<section class="comfort" id="comfort">
+  <div class="si">
+    <div class="comfort-inner reveal">
+      <span class="eyebrow" style="display:block;text-align:center;">A Gentle Space</span>
+      <h2 class="stitle" style="text-align:center;">Your Comfort Matters</h2>
+      <div class="divider divider-c"></div>
+      <p class="sbody" style="text-align:center;margin:0 auto 1.5rem;">Sacred Bloom is a gentle, welcoming space. You will never be pressured to share anything you are not ready to share. Every practice is an invitation, never a requirement. Participation is always by choice.</p>
+      <div class="comfort-quote"><p>"You do not have to perform healing here.<br/>You just have to show up."</p></div>
+      <div class="disclaimer-box">
+        <p><strong>Wellness Disclaimer:</strong> Sacred Bloom Retreat provides wellness, educational, and self-care experiences designed to support rest, reflection, and personal growth. Sacred Bloom Retreat is not therapy, counseling, psychiatric care, or medical treatment of any kind. Our experiences are not a substitute for professional mental health support. If you are experiencing a mental health crisis or require clinical care, please reach out to a qualified healthcare professional. Participation in all activities is voluntary and at each guest's own discretion and comfort level.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMMUNITY GUIDELINES -->
+<section class="guidelines" id="guidelines">
+  <div class="si">
+    <div class="reveal" style="text-align:center;max-width:580px;margin:0 auto 1rem;">
+      <span class="eyebrow" style="display:block;text-align:center;">How We Hold Space Together</span>
+      <h2 class="stitle" style="text-align:center;">Community Guidelines</h2>
+      <div class="divider divider-c"></div>
+      <p class="sbody" style="text-align:center;margin:0 auto;">Every woman who enters the Sacred Bloom circle agrees to honor these simple, sacred principles.</p>
+    </div>
+    <div class="gl-grid reveal">
+      <div class="gl-card"><span class="gl-icon">🔒</span><h3>Confidentiality</h3><p>What is shared in the circle stays in the circle. Always.</p></div>
+      <div class="gl-card"><span class="gl-icon">🤍</span><h3>Kindness</h3><p>We speak to one another with gentleness, compassion, and care.</p></div>
+      <div class="gl-card"><span class="gl-icon">🙏</span><h3>Respect</h3><p>Every woman's story, culture, body, and journey is honored without question.</p></div>
+      <div class="gl-card"><span class="gl-icon">🌸</span><h3>No Judgment</h3><p>There is no right or wrong way to feel here. All emotions are welcome.</p></div>
+      <div class="gl-card"><span class="gl-icon">✋</span><h3>Consent</h3><p>We ask before touching. We listen before speaking. We honor personal space.</p></div>
+      <div class="gl-card"><span class="gl-icon">💜</span><h3>Personal Boundaries</h3><p>Every woman has the right to participate, observe, or rest — always without explanation.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PARTICIPANT WAIVER -->
+<section class="waiver" id="waiver">
+  <div class="si">
+    <div class="reveal" style="max-width:760px;margin:0 auto;">
+      <span class="eyebrow">Before You Attend</span>
+      <h2 class="stitle">Participant Information</h2>
+      <div class="divider"></div>
+      <p class="sbody">To ensure every guest has the safest, most supported experience possible, we ask all participants to review and agree to the following before attending a Sacred Bloom retreat.</p>
+      <div class="waiver-box">
+        <h3>Participation Agreement</h3>
+        <ul class="waiver-list">
+          <li>I understand that all activities at Sacred Bloom Retreat are voluntary. I may participate at whatever level feels comfortable and safe for me.</li>
+          <li>I understand that Sacred Bloom Retreat offers wellness and self-care experiences and is not a substitute for therapy, medical care, or mental health treatment.</li>
+          <li>I agree to honor the confidentiality of all other participants and to respect the community guidelines of the Sacred Bloom circle.</li>
+          <li>I will inform Sacred Bloom in advance of any medical conditions, physical limitations, or special needs that may affect my participation.</li>
+          <li>I consent to participate in activities including guided meditation, breathwork, sound healing, journaling, and gentle movement at my own comfort level.</li>
+          <li>I understand that Sacred Bloom Retreat reserves the right to ask any participant to leave if community guidelines are not respected.</li>
+        </ul>
+        <h3 style="margin-top:1.5rem;font-size:1rem;color:var(--purple);">Photo & Video Consent</h3>
+        <p style="font-size:0.85rem;font-weight:300;color:var(--text-mid);line-height:1.7;margin:0.5rem 0 1rem;">Sacred Bloom may photograph or video experiences for use on our website and social media. Please indicate your preference:</p>
+        <div class="consent-options">
+          <label class="consent-opt"><input type="radio" name="photo" value="yes" /> Yes, I consent to photos/video</label>
+          <label class="consent-opt"><input type="radio" name="photo" value="no" /> No, please do not photograph me</label>
+          <label class="consent-opt"><input type="radio" name="photo" value="ask" /> Please ask me each time</label>
+        </div>
+        <div style="margin-top:1.5rem;padding:1rem 1.2rem;background:rgba(122,158,126,0.1);border-left:2px solid var(--sage);border-radius:2px;">
+          <p style="font-size:0.8rem;font-weight:300;color:var(--text-mid);">🌿 <strong>Accessibility:</strong> Sacred Bloom strives to make all events welcoming and accessible to women of all abilities and needs. If you require any accommodation, please contact us at contact@sacredbloomretreat.com before your retreat and we will do everything we can to support you.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRIVATE RETREATS -->
+<section class="private" id="private">
+  <div class="si">
+    <div class="private-grid reveal">
+      <div>
+        <span class="eyebrow" style="color:var(--gold-light);">Custom Experiences</span>
+        <h2 class="stitle" style="color:var(--white);">Private Retreats & Group Experiences</h2>
+        <div class="divider" style="background:var(--gold-light);"></div>
+        <p style="font-size:1rem;font-weight:300;line-height:1.9;color:rgba(255,255,255,0.7);margin-bottom:1.2rem;">Sacred Bloom can be brought to your community. We design custom healing experiences for groups of all kinds — intimate, powerful, and tailored to your people.</p>
+        <p style="font-size:0.9rem;font-weight:300;line-height:1.9;color:rgba(255,255,255,0.5);margin-bottom:2rem;">Whether it's a birthday gathering, a sisterhood circle, a church wellness day, a student retreat, or a corporate wellness event — we will create something sacred for your group.</p>
+        <a href="#contact" class="btn-primary">Inquire About a Private Retreat</a>
+      </div>
+      <div class="private-cards">
+        <div class="pc"><span class="pc-icon">🎂</span><div class="pc-text"><p>Birthday Celebrations</p><small>Honor her with something sacred</small></div></div>
+        <div class="pc"><span class="pc-icon">🌸</span><div class="pc-text"><p>Sisterhood & Women's Circles</p><small>Community healing experiences</small></div></div>
+        <div class="pc"><span class="pc-icon">🙏</span><div class="pc-text"><p>Churches & Faith Communities</p><small>Wellness rooted in faith and reflection</small></div></div>
+        <div class="pc"><span class="pc-icon">🎓</span><div class="pc-text"><p>Student & Youth Groups</p><small>Healing for the next generation</small></div></div>
+        <div class="pc"><span class="pc-icon">🏢</span><div class="pc-text"><p>Corporate Wellness</p><small>Burnout recovery & team restoration</small></div></div>
+        <div class="pc"><span class="pc-icon">🌺</span><div class="pc-text"><p>Women's Organizations</p><small>Professional & community groups</small></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="testimonials">
+  <div class="si">
+    <div class="reveal" style="text-align:center;margin-bottom:3rem;">
+      <span class="eyebrow">Voices from the Circle</span>
+      <h2 class="stitle">What Women Are Saying</h2>
+      <div class="divider divider-c"></div>
+      <p class="sbody" style="text-align:center;margin:0 auto;">Our first retreats are coming soon. Real testimonials from real women will live here — in their own words, after their own Sacred Bloom experience.</p>
+    </div>
+    <div class="test-grid">
+      <div class="test-card reveal"><div class="test-q">"</div><p class="test-text">This space is being held for a woman who will sit in our circle, exhale for the first time in a long time, and find words for what she felt.</p><div class="test-author"><div class="test-avatar" style="background:linear-gradient(135deg,var(--purple),var(--pink));"></div><div class="test-meta"><p>First Retreat Guest</p><small>Boston, MA — Coming 2026</small></div></div></div>
+      <div class="test-card reveal"><div class="test-q">"</div><p class="test-text">This space is waiting for the woman who discovers she is not alone in what she has been carrying — and who leaves lighter than she arrived.</p><div class="test-author"><div class="test-avatar" style="background:linear-gradient(135deg,var(--gold),var(--pink-light));"></div><div class="test-meta"><p>Sacred Bloom Community Member</p><small>New England — Coming 2026</small></div></div></div>
+      <div class="test-card reveal"><div class="test-q">"</div><p class="test-text">And this space is for the woman who almost didn't come — who sat in her car for five minutes before walking in — and then told everyone she knew what happened when she did.</p><div class="test-author"><div class="test-avatar" style="background:linear-gradient(135deg,var(--sage),var(--purple));"></div><div class="test-meta"><p>Future Sacred Bloom Guest</p><small>Coming 2026</small></div></div></div>
+    </div>
+    <div class="reveal" style="text-align:center;margin-top:3rem;">
+      <p style="font-size:0.86rem;font-weight:300;color:var(--text-light);font-style:italic;margin-bottom:1.5rem;">Could one of these be yours? Join the waitlist for our first retreat.</p>
+      <a href="#waitlist" class="btn-gold-outline">Join the Waitlist</a>
+    </div>
+  </div>
+</section>
+
+<!-- WHY WOMEN CHOOSE SACRED BLOOM -->
+<section style="background:var(--cream);padding:6rem 2rem;" id="why">
+  <div class="si">
+    <div class="reveal" style="text-align:center;max-width:540px;margin:0 auto 3rem;">
+      <span class="eyebrow" style="display:block;text-align:center;">Trust</span>
+      <h2 class="stitle" style="text-align:center;">Why Women Choose Sacred Bloom</h2>
+      <div class="divider divider-c" aria-hidden="true"></div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.4rem;" class="reveal">
+      <div style="background:var(--white);padding:2.4rem 2rem;border-radius:2px;text-align:center;border-top:2px solid var(--gold);transition:all 0.35s;" onmouseover="this.style.transform='translateY(-5px)';this.style.boxShadow='0 18px 48px rgba(59,31,94,0.1)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
+        <span style="font-size:2rem;margin-bottom:1rem;display:block;" aria-hidden="true">✨</span>
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--purple);margin-bottom:0.55rem;">Small, Intimate Retreats</h3>
+        <p style="font-size:0.83rem;font-weight:300;color:var(--text-mid);line-height:1.75;">Every experience is intentionally intimate — designed so every woman feels seen, held, and truly present.</p>
+      </div>
+      <div style="background:var(--white);padding:2.4rem 2rem;border-radius:2px;text-align:center;border-top:2px solid var(--gold);transition:all 0.35s;" onmouseover="this.style.transform='translateY(-5px)';this.style.boxShadow='0 18px 48px rgba(59,31,94,0.1)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
+        <span style="font-size:2rem;margin-bottom:1rem;display:block;" aria-hidden="true">🌸</span>
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--purple);margin-bottom:0.55rem;">Maximum 8 Women</h3>
+        <p style="font-size:0.83rem;font-weight:300;color:var(--text-mid);line-height:1.75;">We keep our circles small on purpose. Real healing happens in spaces where you are known, not lost in a crowd.</p>
+      </div>
+      <div style="background:var(--white);padding:2.4rem 2rem;border-radius:2px;text-align:center;border-top:2px solid var(--gold);transition:all 0.35s;" onmouseover="this.style.transform='translateY(-5px)';this.style.boxShadow='0 18px 48px rgba(59,31,94,0.1)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
+        <span style="font-size:2rem;margin-bottom:1rem;display:block;" aria-hidden="true">🤍</span>
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--purple);margin-bottom:0.55rem;">Thoughtfully Curated</h3>
+        <p style="font-size:0.83rem;font-weight:300;color:var(--text-mid);line-height:1.75;">Every element — the teas, the candles, the music, the venue — is chosen with intention and care for the women attending.</p>
+      </div>
+      <div style="background:var(--white);padding:2.4rem 2rem;border-radius:2px;text-align:center;border-top:2px solid var(--gold);transition:all 0.35s;" onmouseover="this.style.transform='translateY(-5px)';this.style.boxShadow='0 18px 48px rgba(59,31,94,0.1)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
+        <span style="font-size:2rem;margin-bottom:1rem;display:block;" aria-hidden="true">🌿</span>
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--purple);margin-bottom:0.55rem;">Founded with Compassion</h3>
+        <p style="font-size:0.83rem;font-weight:300;color:var(--text-mid);line-height:1.75;">Sacred Bloom was not built from a business idea. It was built from lived experience, personal healing, and a deep calling to serve women.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- JAMAICA VISION -->
+<section class="vision" id="vision">
+  <div class="si reveal" style="max-width:800px;margin:0 auto;text-align:center;">
+    <span class="eyebrow" style="color:var(--gold-light);">The Long-Term Dream</span>
+    <h2 class="stitle" style="color:var(--white);">The Jamaica Vision</h2>
+    <div class="divider divider-c" style="background:var(--gold-light);"></div>
+    <div class="flags"><span>🇺🇸</span><div class="flag-line"></div><span>✦</span><div class="flag-line"></div><span>🇯🇲</span></div>
+    <p class="vision-body">Sacred Bloom Retreat currently creates beautiful, intimate healing experiences in carefully selected venues across Boston and New England. We are a growing retreat brand — rooted in community, driven by purpose, and building toward something extraordinary.</p>
+    <div class="vision-quote">"My long-term dream is to open a permanent Sacred Bloom sanctuary in Jamaica — where women from around the world can come home to themselves, surrounded by the island's natural beauty, botanical medicine, and ancient healing energy."<br/><br/><span style="font-size:0.82rem;color:rgba(232,213,163,0.65);letter-spacing:0.08em;">— Iesha Levers, Founder</span></div>
+    <p class="vision-body">This vision is not yet a reality — it is a calling we are actively building toward, one retreat, one woman, one healing circle at a time. When you join Sacred Bloom today, you become part of this journey.</p>
+    <br/>
+    <a href="#waitlist" class="btn-gold-outline">Be Part of the Journey</a>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="si">
+    <div class="reveal">
+      <span class="eyebrow">Questions Answered</span>
+      <h2 class="stitle">Frequently Asked Questions</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="faq-list reveal">
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Who are Sacred Bloom retreats for?<span class="faq-icon">+</span></button><div class="faq-a"><p>Sacred Bloom is for women of all backgrounds, ages, and healing journeys. Whether you are going through a major life transition, feeling burned out, or simply ready to invest in yourself — you are welcome here. No prior experience with meditation, journaling, or wellness practices is needed. Just bring yourself.</p></div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">When are the next retreat dates?<span class="faq-icon">+</span></button><div class="faq-a"><p>We are currently finalizing our upcoming retreat schedule for Boston and New England. Join our waitlist to receive priority access and be the very first to know when dates are announced. Waitlist members always receive early bird pricing and first access to limited spots.</p></div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What should I wear or bring?<span class="faq-icon">+</span></button><div class="faq-a"><p>Wear something comfortable and soft — layers are ideal. Bring an open heart and an open mind. Everything else — your journal, your tea, your candle, your gift bag — is provided for you. You arrive. We take care of the rest.</p></div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">How many women attend each retreat?<span class="faq-icon">+</span></button><div class="faq-a"><p>Sacred Bloom retreats are intentionally intimate — a maximum of 8 women per event. This ensures every woman receives real attention, real space, and a genuinely personal experience. We believe healing happens in small, safe, sacred circles.</p></div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What is the cancellation and refund policy?<span class="faq-icon">+</span></button><div class="faq-a"><p>We offer a full refund for cancellations made 7 or more days before the event date. Cancellations made between 3–6 days before the event receive a 50% refund. Cancellations within 48 hours receive a credit toward a future Sacred Bloom experience, valid for 6 months. We understand life happens — please reach out and we will always do our best to work with you. Full policy available below.</p></div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Can I book a private retreat for my group?<span class="faq-icon">+</span></button><div class="faq-a"><p>Yes — private group retreats are available for birthdays, sisterhood circles, corporate wellness, churches, student groups, women's organizations, and more. Contact us directly to discuss a custom Sacred Bloom experience designed specifically for your group.</p></div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Is Sacred Bloom therapy?<span class="faq-icon">+</span></button><div class="faq-a"><p>No. Sacred Bloom Retreat provides wellness, educational, and self-care experiences. We are not therapists and our retreats are not a substitute for therapy, counseling, psychiatric care, or medical treatment. If you are experiencing a mental health crisis or require clinical support, please reach out to a qualified professional.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- YOUR INVITATION -->
+<section style="background:var(--cream);padding:7rem 2rem;" id="invitation">
+  <div class="si">
+    <div class="reveal" style="max-width:700px;margin:0 auto;text-align:center;">
+      <span class="eyebrow">You Are Welcome Here</span>
+      <h2 class="stitle">Your Invitation</h2>
+      <div class="divider divider-c"></div>
+      <div style="margin:2.5rem 0;">
+        <p style="font-family:'Cormorant Garamond',serif;font-size:clamp(1.2rem,2.5vw,1.5rem);font-weight:300;color:var(--text-dark);line-height:1.9;margin-bottom:1.2rem;">If you have been carrying the weight of the world in silence —</p>
+        <p style="font-family:'Cormorant Garamond',serif;font-size:clamp(1.2rem,2.5vw,1.5rem);font-weight:300;color:var(--text-dark);line-height:1.9;margin-bottom:1.2rem;">If you have been pouring into everyone else while running on empty —</p>
+        <p style="font-family:'Cormorant Garamond',serif;font-size:clamp(1.2rem,2.5vw,1.5rem);font-weight:300;color:var(--text-dark);line-height:1.9;margin-bottom:1.2rem;">If you are longing for just one day where you do not have to be strong —</p>
+        <p style="font-family:'Cormorant Garamond',serif;font-size:clamp(1.2rem,2.5vw,1.5rem);font-weight:300;color:var(--text-dark);line-height:1.9;margin-bottom:2rem;">If some quiet part of you has been waiting for a space that was made just for you —</p>
+        <div style="width:60px;height:1px;background:var(--gold);margin:2rem auto;"></div>
+        <p style="font-family:'Cormorant Garamond',serif;font-size:clamp(1.4rem,3vw,1.9rem);font-weight:300;color:var(--purple);line-height:1.7;font-style:italic;">We saved a place for you.</p>
+        <div style="width:60px;height:1px;background:var(--gold);margin:2rem auto;"></div>
+        <p style="font-family:'Cormorant Garamond',serif;font-size:clamp(1.1rem,2vw,1.3rem);font-weight:300;color:var(--text-mid);line-height:1.9;">You do not have to be ready.<br/>You do not have to have it together.<br/>You only have to come as you are.</p>
+        <p style="font-family:'Cormorant Garamond',serif;font-size:clamp(1.2rem,2.5vw,1.5rem);font-weight:300;color:var(--purple);line-height:1.9;margin-top:1.5rem;font-style:italic;">When you are ready — we will be here.</p>
+      </div>
+      <div style="margin-top:3rem;display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+        <a href="#waitlist" class="btn-primary">Join the Waitlist</a>
+        <a href="#contact" class="btn-gold-outline">Get in Touch</a>
+      </div>
+      <p style="margin-top:2rem;font-size:0.8rem;font-weight:300;color:var(--text-light);font-style:italic;">— Iesha Levers, Founder, Sacred Bloom Retreat</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="si">
+    <div class="reveal">
+      <span class="eyebrow" style="color:var(--gold-light);">Get In Touch</span>
+      <h2 class="stitle" style="color:var(--white);">We'd Love to Hear from You</h2>
+      <div class="divider" style="background:var(--gold-light);"></div>
+    </div>
+    <div class="contact-grid">
+      <div class="cf reveal">
+        <input type="text" placeholder="Your Name" />
+        <input type="email" placeholder="Your Email" />
+        <input type="text" placeholder="Subject" />
+        <textarea placeholder="Your message..."></textarea>
+        <button class="btn-primary">Send Message</button>
+      </div>
+      <div class="ci reveal">
+        <h3>Stay Connected</h3>
+        <p>Have a question about an upcoming retreat? Interested in a private Sacred Bloom experience? We would love to connect with you.</p>
+        <div class="nl-box">
+          <h4>🌸 Join the Sacred Bloom Community</h4>
+          <p>Healing resources, retreat announcements, and inspiration from Iesha — delivered to your inbox.</p>
+          <div class="nl-row">
+            <input type="email" placeholder="your@email.com" />
+            <button>Subscribe</button>
+          </div>
+        </div>
+        <p style="font-size:0.75rem;color:rgba(255,255,255,0.4);margin-bottom:0.6rem;letter-spacing:0.12em;text-transform:uppercase;">Follow the Journey</p>
+        <div class="social-row">
+          <a href="#" class="soc" title="Instagram">📷</a>
+          <a href="#" class="soc" title="TikTok">🎵</a>
+          <a href="#" class="soc" title="Pinterest">📌</a>
+          <a href="#" class="soc" title="Facebook">💙</a>
+        </div>
+        <div style="margin-top:2rem;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,0.08);">
+          <p style="font-size:0.8rem;color:rgba(255,255,255,0.35);line-height:2.1;">
+            📧 contact@sacredbloomretreat.com<br/>
+            📍 Boston, Massachusetts<br/>
+            🇯🇲 Future Home: Jamaica, West Indies
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="fl">Sacred Bloom <span>Retreat</span></div>
+      <p>Intimate women's wellness experiences in Boston & New England. Building toward a permanent sanctuary in Jamaica. Founded with love by Iesha Levers.</p>
+      <div style="margin-top:1rem;">
+        <span class="women-owned">🌸 Women-Owned Business</span>
+        <p style="font-size:0.68rem;color:rgba(255,255,255,0.22);margin-top:0.6rem;line-height:1.8;">Founded by Iesha Levers<br/>Boston  •  New England<br/>Future Sanctuary — Jamaica</p>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Explore</h4>
+      <a href="#about">About Iesha</a>
+      <a href="#experiences">Experiences</a>
+      <a href="#upcoming">Upcoming Retreats</a>
+      <a href="#private">Private Retreats</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#vision">Jamaica Vision</a>
+    </div>
+    <div class="footer-col">
+      <h4>Support</h4>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact Us</a>
+      <a href="#waitlist">Join Waitlist</a>
+      <a href="#waiver">Participant Info</a>
+      <a href="#guidelines">Community Guidelines</a>
+    </div>
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <a onclick="openModal('privacy')">Privacy Policy</a>
+      <a onclick="openModal('terms')">Terms & Conditions</a>
+      <a onclick="openModal('refund')">Refund Policy</a>
+      <a onclick="openModal('accessibility')">Accessibility</a>
+      <a onclick="openModal('disclaimer')">Wellness Disclaimer</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Sacred Bloom Retreat. Founded by Iesha Levers. All rights reserved.</p>
+    <p class="tagline">Heal. Bloom. Rise.</p>
+  </div>
+</footer>
+
+<!-- LEGAL MODALS -->
+<div class="modal-overlay" id="modal-privacy" role="dialog" aria-modal="true">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal('privacy')">✕ Close</button>
+    <h2>Privacy Policy</h2>
+    <p class="modal-date">Effective Date: June 2026</p>
+    <p>Sacred Bloom Retreat ("we," "us," or "our") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and protect your personal information when you visit sacredbloomretreat.com or join our waitlist.</p>
+    <h3>Information We Collect</h3>
+    <p>We collect information you provide directly to us, including your name, email address, and any preferences you share when joining our waitlist or contacting us. We do not sell, rent, or share your personal information with third parties for marketing purposes.</p>
+    <h3>How We Use Your Information</h3>
+    <ul><li>To send you retreat announcements and updates you have subscribed to receive</li><li>To respond to your inquiries and provide customer support</li><li>To improve our website and services</li><li>To process bookings and payments (when booking functionality is live)</li></ul>
+    <h3>Email Communications</h3>
+    <p>By joining our waitlist or subscribing to updates, you consent to receive occasional emails from Sacred Bloom Retreat. You may unsubscribe at any time by clicking the unsubscribe link in any email or by contacting us directly at contact@sacredbloomretreat.com.</p>
+    <h3>Data Security</h3>
+    <p>We take reasonable steps to protect your personal information from unauthorized access, use, or disclosure. However, no method of transmission over the internet is 100% secure.</p>
+    <h3>Contact</h3>
+    <p>For privacy questions, contact us at contact@sacredbloomretreat.com.</p>
+  </div>
+</div>
+
+<div class="modal-overlay" id="modal-terms" role="dialog" aria-modal="true">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal('terms')">✕ Close</button>
+    <h2>Terms & Conditions</h2>
+    <p class="modal-date">Effective Date: June 2026</p>
+    <p>By accessing sacredbloomretreat.com or attending a Sacred Bloom Retreat event, you agree to the following terms and conditions.</p>
+    <h3>Services</h3>
+    <p>Sacred Bloom Retreat provides wellness, self-care, and community experiences. Our retreats are not therapy, medical treatment, or mental health services. Participation in all activities is voluntary.</p>
+    <h3>Bookings & Payments</h3>
+    <p>All retreat bookings are subject to availability. Payment confirms your reservation. By booking, you agree to our Cancellation and Refund Policy.</p>
+    <h3>Conduct</h3>
+    <p>All participants agree to honor the Sacred Bloom Community Guidelines. Sacred Bloom Retreat reserves the right to remove any participant who does not respect the safety and wellbeing of other guests, without refund.</p>
+    <h3>Intellectual Property</h3>
+    <p>All content on sacredbloomretreat.com — including text, images, branding, and design — is the property of Sacred Bloom Retreat and may not be reproduced without written permission.</p>
+    <h3>Limitation of Liability</h3>
+    <p>Sacred Bloom Retreat is not liable for any personal injury, loss, or damage arising from participation in retreat activities beyond what is required by applicable law. Participation is at each guest's own voluntary risk.</p>
+    <h3>Contact</h3>
+    <p>For questions, contact contact@sacredbloomretreat.com.</p>
+  </div>
+</div>
+
+<div class="modal-overlay" id="modal-refund" role="dialog" aria-modal="true">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal('refund')">✕ Close</button>
+    <h2>Cancellation & Refund Policy</h2>
+    <p class="modal-date">Effective Date: June 2026</p>
+    <p>We understand that life is unpredictable. Our cancellation policy is designed to be as fair as possible to both our guests and Sacred Bloom Retreat.</p>
+    <h3>Guest Cancellations</h3>
+    <ul>
+      <li><strong>7 or more days before the event:</strong> Full refund to original payment method.</li>
+      <li><strong>3–6 days before the event:</strong> 50% refund to original payment method.</li>
+      <li><strong>48 hours or less before the event:</strong> No cash refund. A credit valid for 6 months toward a future Sacred Bloom experience will be issued.</li>
+      <li><strong>No-show without notice:</strong> No refund or credit.</li>
+    </ul>
+    <h3>Sacred Bloom Cancellations</h3>
+    <p>If Sacred Bloom Retreat cancels an event for any reason, all registered guests will receive a full refund to their original payment method within 5–7 business days.</p>
+    <h3>How to Cancel</h3>
+    <p>To cancel your booking, contact us at contact@sacredbloomretreat.com as early as possible. Please include your name, event date, and booking confirmation.</p>
+    <h3>Questions</h3>
+    <p>If you have a special circumstance not covered above, please reach out. We will always do our best to work with you.</p>
+  </div>
+</div>
+
+<div class="modal-overlay" id="modal-accessibility" role="dialog" aria-modal="true">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal('accessibility')">✕ Close</button>
+    <h2>Accessibility Statement</h2>
+    <p class="modal-date">June 2026</p>
+    <p>Sacred Bloom Retreat is committed to creating experiences that are welcoming and accessible to women of all abilities, backgrounds, and needs.</p>
+    <h3>Our Commitment</h3>
+    <p>We strive to select venues that are physically accessible and to design experiences that can be adapted for guests with varying physical abilities, sensory needs, or other considerations.</p>
+    <h3>Requesting Accommodations</h3>
+    <p>If you have a disability, mobility consideration, sensory sensitivity, or any other need that we should be aware of before your retreat, please contact us at contact@sacredbloomretreat.com at least 5 days before your event. We will do everything we can to ensure your comfort and full participation.</p>
+    <h3>Website Accessibility</h3>
+    <p>We are working to ensure sacredbloomretreat.com meets accessibility standards. If you experience any difficulty using our website, please contact us and we will assist you directly.</p>
+  </div>
+</div>
+
+<div class="modal-overlay" id="modal-disclaimer" role="dialog" aria-modal="true">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal('disclaimer')">✕ Close</button>
+    <h2>Wellness Disclaimer</h2>
+    <p class="modal-date">June 2026</p>
+    <p>Sacred Bloom Retreat provides wellness, educational, and self-care experiences. The following is important for all participants to understand before attending.</p>
+    <h3>Not a Medical or Therapeutic Service</h3>
+    <p>Sacred Bloom Retreat is not a healthcare provider, therapist, counselor, psychiatrist, or medical practice. Our retreats, facilitators, and experiences do not constitute therapy, mental health treatment, psychiatric care, or medical treatment of any kind.</p>
+    <h3>Not a Substitute for Professional Care</h3>
+    <p>Nothing offered at a Sacred Bloom Retreat is intended to diagnose, treat, cure, or prevent any physical or mental health condition. Sacred Bloom experiences are not a replacement for professional medical or mental health support.</p>
+    <h3>If You Are in Crisis</h3>
+    <p>If you are experiencing a mental health crisis, suicidal thoughts, or a medical emergency, please contact a qualified healthcare professional or emergency services immediately. In the United States, you may also call or text 988 (Suicide and Crisis Lifeline) for immediate support.</p>
+    <h3>Voluntary Participation</h3>
+    <p>All activities at Sacred Bloom Retreat are voluntary. Guests are encouraged to participate only at a level that feels safe and comfortable for them at all times.</p>
+  </div>
+</div>
+
+<script>
+// Scroll reveal
+const reveals = document.querySelectorAll('.reveal');
+const obs = new IntersectionObserver((entries) => {
+  entries.forEach((e, i) => {
+    if (e.isIntersecting) {
+      setTimeout(() => e.target.classList.add('visible'), i * 70);
+      obs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.07 });
+reveals.forEach(el => obs.observe(el));
+
+// FAQ
+function toggleFaq(btn) {
+  const a = btn.nextElementSibling;
+  const ic = btn.querySelector('.faq-icon');
+  const open = a.classList.contains('open');
+  document.querySelectorAll('.faq-a').forEach(x => x.classList.remove('open'));
+  document.querySelectorAll('.faq-icon').forEach(x => x.textContent = '+');
+  if (!open) { a.classList.add('open'); ic.textContent = '−'; }
+}
+
+// Nav
+window.addEventListener('scroll', () => {
+  document.getElementById('main-nav').style.boxShadow =
+    window.scrollY > 50 ? '0 4px 30px rgba(59,31,94,0.12)' : 'none';
+});
+
+// Hamburger
+document.getElementById('hamburger').addEventListener('click', () => {
+  document.getElementById('nav-links').classList.toggle('open');
+});
+document.querySelectorAll('.nav-links a').forEach(a => {
+  a.addEventListener('click', () => document.getElementById('nav-links').classList.remove('open'));
+});
+
+// Legal modals
+function openModal(id) {
+  document.getElementById('modal-' + id).classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeModal(id) {
+  document.getElementById('modal-' + id).classList.remove('open');
+  document.body.style.overflow = '';
+}
+document.querySelectorAll('.modal-overlay').forEach(overlay => {
+  overlay.addEventListener('click', function(e) {
+    if (e.target === this) {
+      this.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+  });
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') {
+    document.querySelectorAll('.modal-overlay.open').forEach(m => {
+      m.classList.remove('open');
+      document.body.style.overflow = '';
+    });
+  }
+});
+</script>
+</body>
+</html>
